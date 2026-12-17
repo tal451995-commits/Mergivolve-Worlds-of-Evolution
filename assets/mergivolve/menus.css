@@ -1,6 +1,6 @@
 /* Redesigned menus: the game's own modal (shop, missions, sanctuary, settings...) re-skinned with the approved art (9-slice panel/buttons). */
 #modalBackdrop{align-items:center!important;background:#241a44d0!important;backdrop-filter:blur(3px)}
-#modalBackdrop .modal{position:relative;width:min(560px,100%);max-height:84vh;overflow:visible;display:flex;flex-direction:column;background:none!important;box-shadow:none!important;border:solid transparent!important;border-width:34px!important;border-image:url(../ui/menus/panel_cream_9s.png) 34 fill/34px stretch!important;padding:0 10px 6px!important;margin-top:30px;filter:drop-shadow(0 14px 18px #0007);font-family:'Fredoka','Rubik',system-ui,sans-serif;color:#744736}
+#modalBackdrop .modal{position:relative;width:min(560px,100%);max-height:84vh;overflow:visible;display:flex;flex-direction:column;background:none!important;box-shadow:none!important;border:solid transparent!important;border-width:34px!important;border-image:url(../UI/Menus/panel_cream_9s.png) 34 fill/34px stretch!important;padding:0 10px 6px!important;margin-top:30px;filter:drop-shadow(0 14px 18px #0007);font-family:'Fredoka','Rubik',system-ui,sans-serif;color:#744736}
 #modalBackdrop .modal-head{position:sticky;top:-6px;z-index:10;background:none!important;padding:0 0 10px;text-align:center;display:block!important}
 #modalBackdrop .modal-title{display:inline-block;margin:-62px auto 6px;padding:6px 38px;font:700 28px/34px 'Fredoka','Rubik',system-ui,sans-serif;color:#fff;background:linear-gradient(#c58bf0,#8a46d0 60%,#6a33b0);border:4px solid #e6c9f8;border-radius:20px;-webkit-text-stroke:6px #4b2a8a;paint-order:stroke fill;box-shadow:0 5px 0 #44238a;text-align:center}
 #modalBackdrop .close-btn{position:absolute!important;right:-14px;top:-50px;width:44px;height:44px;border-radius:50%;border:4px solid #fff3d8;background:linear-gradient(#c58bf0,#7d3fc4);color:#fff;font:700 28px/32px system-ui;padding:0;box-shadow:0 3px 0 #44238a}
@@ -10,8 +10,8 @@
 #modalBackdrop .shop-currency{display:inline-flex;align-items:center;gap:6px;padding:2px 16px 2px 8px;background:#2b2147;border:3px solid #ffd34a;border-radius:18px;color:#fff;font-size:22px;line-height:30px}
 .mv-ico{display:inline-block;width:1.25em;height:1.3em;object-fit:contain;vertical-align:-.28em}
 #modalBackdrop .shop-tabs{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:8px 0 10px}
-#modalBackdrop .shop-tab{height:44px;padding:0 4px;border:solid transparent;border-width:0 18px;border-image:url(../ui/menus/btn_blue_9s.png) 0 24 fill/0 18px stretch;background:none;color:#fff;font:700 18px/38px 'Fredoka','Rubik',system-ui,sans-serif;-webkit-text-stroke:5px #174c8f;paint-order:stroke fill}
-#modalBackdrop .shop-tab.active{border-image-source:url(../ui/menus/btn_green_9s.png);-webkit-text-stroke-color:#1f6a10}
+#modalBackdrop .shop-tab{height:44px;padding:0 4px;border:solid transparent;border-width:0 18px;border-image:url(../UI/Menus/btn_blue_9s.png) 0 24 fill/0 18px stretch;background:none;color:#fff;font:700 18px/38px 'Fredoka','Rubik',system-ui,sans-serif;-webkit-text-stroke:5px #174c8f;paint-order:stroke fill}
+#modalBackdrop .shop-tab.active{border-image-source:url(../UI/Menus/btn_green_9s.png);-webkit-text-stroke-color:#1f6a10}
 #modalBackdrop .shop-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
 #modalBackdrop .shop-product{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;padding:12px 10px;background:linear-gradient(#fffaf0,#f6e3b8);border:3px solid #e9c98e;border-radius:20px;box-shadow:0 4px 0 #b98f4e}
 #modalBackdrop .shop-product-top{display:flex;flex-direction:column;align-items:center;gap:2px;width:100%}
@@ -19,9 +19,9 @@
 #modalBackdrop .shop-product-icon img{max-width:68px;max-height:68px;filter:drop-shadow(0 3px 2px #0003)}
 #modalBackdrop .shop-price{display:inline-flex;align-items:center;gap:4px;padding:0 12px 0 6px;background:#2b2147;border:3px solid #ffd34a;border-radius:16px;color:#fff;font-size:18px;line-height:24px}
 #modalBackdrop .shop-product-name{font-size:19px;line-height:22px;color:#833d06;font-weight:700}#modalBackdrop .shop-product-desc{font-size:14px;line-height:17px;color:#744736;font-weight:600;flex:1}
-#modalBackdrop button:not(.close-btn):not(.shop-tab):not([data-close]){border:solid transparent;border-width:22px 20px;border-image:url(../ui/menus/btn_green_9s.png) 22 24 fill/22px 20px stretch;background:none!important;box-shadow:none!important;color:#fff;min-height:0;height:auto;font:700 17px/20px 'Fredoka','Rubik',system-ui,sans-serif;-webkit-text-stroke:5px #1f6a10;paint-order:stroke fill;cursor:pointer;padding:0 2px}
+#modalBackdrop button:not(.close-btn):not(.shop-tab):not([data-close]){border:solid transparent;border-width:22px 20px;border-image:url(../UI/Menus/btn_green_9s.png) 22 24 fill/22px 20px stretch;background:none!important;box-shadow:none!important;color:#fff;min-height:0;height:auto;font:700 17px/20px 'Fredoka','Rubik',system-ui,sans-serif;-webkit-text-stroke:5px #1f6a10;paint-order:stroke fill;cursor:pointer;padding:0 2px}
 #modalBackdrop button:disabled{filter:grayscale(.85) brightness(.92);cursor:not-allowed}
-#modalBackdrop .shop-product-action.owned{border-image-source:url(../ui/menus/btn_blue_9s.png);-webkit-text-stroke-color:#174c8f}
+#modalBackdrop .shop-product-action.owned{border-image-source:url(../UI/Menus/btn_blue_9s.png);-webkit-text-stroke-color:#174c8f}
 
 #modalBackdrop #modalBody{overflow:auto;max-height:calc(84vh - 150px);padding:4px 4px 8px;overscroll-behavior:contain}
 #modalBackdrop .modal-head{position:relative;top:0;flex:none}
@@ -32,3 +32,4 @@
 #modalBackdrop .shop-product-action{width:100%;font-size:18px}
 #modalBackdrop .mv-empty-icon{display:none!important}
 #modalBackdrop .mission-row{display:flex;align-items:center;gap:10px}
+
