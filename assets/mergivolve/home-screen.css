@@ -1,0 +1,69 @@
+/* Mergivolve home screen — real components built from the PNG library (assets/ui). Design space = merge-home-shell.png (736 x 1403); the stage is scaled to fit. */
+html.hs-on body{overflow:hidden;background:#1d3156}
+html.hs-on .game-shell>*:not(#homeScreen){display:none!important}
+html.hs-on .game-shell{padding:0!important;margin:0!important;max-width:none!important;min-height:0!important;width:100%!important;background:none!important;border:0!important;box-shadow:none!important}
+#homeScreen{position:fixed;inset:0;z-index:1;overflow:hidden;direction:ltr;background:radial-gradient(ellipse at 50% 12%,#e9b690 0,#c98a70 20%,#7a4a52 38%,#2b4670 60%,#1d3156 100%);font-family:'Fredoka','Rubik','Nunito',system-ui,sans-serif;font-weight:700}
+#hsStage{position:absolute;left:0;top:0;width:736px;height:1403px;transform-origin:0 0}
+#hsStage>*{position:absolute;margin:0}
+#hsStage img{display:block;user-select:none;-webkit-user-drag:none;pointer-events:none}
+#hsStage button{padding:0;border:0;background:none;cursor:pointer;font:inherit;color:inherit;-webkit-tap-highlight-color:transparent;transition:transform .08s ease,filter .08s ease}
+#hsStage button:active{transform:translateY(2px) scale(.985);filter:brightness(.95)}
+#hsStage button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.hs-logo{left:204px;top:11px;width:366px;height:95px;}.hs-avatar{left:8px;top:17px;width:139px;height:143px;}.hs-cart{left:617px;top:25px;width:111px;height:115px;}
+.hs-energy{left:150px;top:103px;width:188px;height:45px;}.hs-tab{left:194px;top:146px;width:82px;height:25px;}.hs-coins{left:348px;top:106px;width:136px;height:54px;}.hs-gems{left:493px;top:107px;width:124px;height:53px;}
+.hs-event{left:24px;top:186px;width:315px;height:116px;}.hs-quests{left:397px;top:186px;width:314px;height:116px;}
+.hs-banner{left:0px;top:305px;width:736px;height:95px;}.hs-info{left:6px;top:336px;width:34px;height:56px;}.hs-close{left:684px;top:336px;width:48px;height:56px;}
+.hs-board{left:73px;top:409px;width:591px;height:761px;z-index:1;background:#f6ebcf}.hs-frame{left:0px;top:388px;width:736px;height:914px;z-index:2}
+.hs-inv{left:122px;top:1184px;width:110px;height:88px;z-index:3}.hs-daily{left:252px;top:1184px;width:234px;height:86px;z-index:3}.hs-offer{left:505px;top:1184px;width:111px;height:88px;z-index:3}
+.hs-panel{left:125px;top:1306px;width:488px;height:94px;}.hs-chest{left:15px;top:1317px;width:75px;height:86px;}.hs-tool{left:628px;top:1316px;width:96px;height:87px;}
+.hs-logo,.hs-banner,.hs-tab,.hs-panel{z-index:2}.hs-avatar,.hs-cart,.hs-energy,.hs-coins,.hs-gems,.hs-event,.hs-quests,.hs-chest,.hs-tool,.hs-info,.hs-close{z-index:4}
+.hs-btn img,.hs-pill img,.hs-card img{width:100%;height:100%}
+/* live (dynamic) text and bars */
+.hs-num{position:absolute;display:flex;align-items:center;justify-content:center;font-size:29px;line-height:1;letter-spacing:.5px;pointer-events:none}
+#hsStage #coinsVal,#hsStage #gemsVal{position:absolute;left:0;top:0;font-size:29px;font-weight:700;line-height:1;color:#3a4478;margin:0}
+.hs-coins .hs-num{left:60px;top:9px;width:68px;height:34px;color:#3a4478}.hs-gems .hs-num{left:52px;top:9px;width:58px;height:34px;color:#3e487d}
+.hs-ebar{position:absolute;left:40px;top:13px;width:102px;height:30px;border-radius:14px;overflow:hidden;pointer-events:none}
+.hs-ebar #energyFill{display:block;height:100%;max-width:100%;border-radius:14px;background:linear-gradient(#ffe97a,#ffd53b 45%,#f69925)!important;box-shadow:inset 0 -3px 0 rgba(150,70,10,.25)}
+.hs-enum{position:absolute;left:40px;top:13px;width:102px;height:30px;display:flex;align-items:center;justify-content:center;font-size:27px;color:#fff;-webkit-text-stroke:4px #8a5a10;paint-order:stroke fill;pointer-events:none}
+#hsStage #energyVal{color:#fff;font-size:27px;font-weight:700;margin:0;-webkit-text-stroke:4px #8a5a10;paint-order:stroke fill}
+.hs-tab .hs-t{position:absolute;left:12px;top:3px;width:58px;text-align:center;font-size:14px;color:#744736}
+.hs-gtrack{left:54px;top:350px;width:546px;height:20px;border-radius:10px;overflow:hidden;z-index:2;pointer-events:none}
+.hs-gtrack #worldProgress{display:block;height:100%;max-width:100%;border-radius:10px;background:linear-gradient(#c4f667,#5fcd34 50%,#35a022)!important}
+.hs-glabel{left:470px;top:376px;width:200px;text-align:right;z-index:2;font-size:14px;color:#fff;-webkit-text-stroke:3px #7a4a24;paint-order:stroke fill;pointer-events:none}
+#hsStage #mergeCount{color:#fff;font-size:14px;font-weight:700;margin:0;-webkit-text-stroke:3px #7a4a24;paint-order:stroke fill}
+.hs-banner.hs-collapsed~.hs-gtrack,.hs-banner.hs-collapsed~.hs-glabel{display:none}
+.hs-ptext{position:absolute;left:34px;top:30px;width:420px;height:46px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:21px;line-height:24px;color:#833d06;pointer-events:none}
+/* the board: real cells in the transparent interior of the frame */
+.hs-board .board-frame{width:100%;height:100%;margin:0!important;padding:0!important;background:none!important;border:0!important;box-shadow:none!important;display:block}
+.hs-board .board-footer{display:none!important}
+.hs-board #board{width:100%!important;height:100%!important;display:grid!important;grid-template-columns:repeat(7,1fr)!important;grid-template-rows:repeat(9,1fr)!important;gap:0!important;padding:0!important;background:none!important;border:0!important;box-shadow:none!important;aspect-ratio:auto!important;border-radius:0!important}
+.hs-board #board .cell{position:relative;border-radius:0!important;border:0!important;box-shadow:none!important;min-width:0;min-height:0;overflow:visible;background:#f6ebcf!important}
+.hs-board #board .cell:nth-child(odd){background:#ecd0a8!important}
+.hs-board #board .cell.selected{background:#ffe7a0!important;outline:3px solid #ffc83a;outline-offset:-3px}
+.hs-board #board .cell::before{display:none!important}
+.hs-board #board .cell:nth-child(60)::before{display:block!important;filter:none!important;box-shadow:none!important;border-radius:0!important;opacity:1!important;content:"";position:absolute;left:50%;bottom:-6px;width:106px;height:115px;transform:translateX(-50%);background:url(../ui/decoration/gate_keyhole_arch.png) no-repeat center/contain;pointer-events:none;z-index:0}
+.hs-board #board .cell>*{position:relative;z-index:1}
+@media (prefers-reduced-motion:reduce){#hsStage button{transition:none}}
+
+html.hs-on #pngGalleryButton{display:none!important}
+
+/* decoration wrappers never take pointer events (the board underneath must stay tappable) */
+.hs-frame,.hs-logo,.hs-banner,.hs-tab,.hs-panel{pointer-events:none}
+
+.hs-ms{pointer-events:none;z-index:3}.hs-ms-coin{left:404px;top:343px;width:29px;height:31px}.hs-ms-gem{left:505px;top:339px;width:33px;height:35px}
+.hs-ms img{width:100%;height:100%}
+.hs-banner.hs-collapsed~.hs-ms{display:none}
+
+/* live card texts (replace the text that used to be baked into the card art) */
+.hs-qt{position:absolute;left:48px;top:12px;width:152px;text-align:center;font-size:29px;line-height:36px;color:#fff;-webkit-text-stroke:7px #6a2aa8;paint-order:stroke fill;pointer-events:none}
+.hs-qr{position:absolute;left:12px;width:200px;display:flex;align-items:center;gap:8px;font-size:17px;line-height:20px;color:#833d06;text-align:left;pointer-events:none}.hs-qr1{top:56px}.hs-qr2{top:79px}
+.hs-qr img{width:26px;height:auto;flex:none;pointer-events:none}.hs-cb{width:16px;height:16px;border-radius:4px;background:#e2c8ad;border:2px solid #d4b392;flex:none;margin:0 5px}.hs-qr span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hs-qc{position:absolute;left:216px;top:84px;width:92px;text-align:center;font-size:21px;line-height:24px;color:#4b1f7a;pointer-events:none}
+.hs-et{position:absolute;left:186px;top:83px;width:66px;text-align:center;font-size:21px;line-height:24px;color:#4b1f7a;pointer-events:none}
+
+.hs-btn img,.hs-pill img,.hs-card img{object-fit:contain}
+.hs-chest,.hs-tool{display:flex;align-items:center;justify-content:center}
+
+.hs-qt{white-space:nowrap;font-size:25px;line-height:34px;-webkit-text-stroke:6px #6a2aa8}
+.hs-qr{font-size:15px;line-height:18px}.hs-qr span{max-width:158px}
+.hs-et{white-space:nowrap;font-size:19px;left:184px;width:70px}.hs-qc{white-space:nowrap;font-size:20px}
