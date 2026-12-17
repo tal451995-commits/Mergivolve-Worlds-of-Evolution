@@ -33,3 +33,212 @@
 #modalBackdrop .mv-empty-icon{display:none!important}
 #modalBackdrop .mission-row{display:flex;align-items:center;gap:10px}
 
+/* Mergivolve — polished Daily Missions and Shop */
+#modalBackdrop .modal {
+  width: min(540px, calc(100vw - 24px));
+  max-height: 88dvh;
+  margin: 18px auto;
+  border-width: 28px !important;
+  padding: 0 8px 8px !important;
+}
+
+#modalBackdrop #modalBody {
+  max-height: calc(88dvh - 125px);
+  padding: 8px 6px 14px;
+}
+
+/* Modal title */
+#modalBackdrop .modal-title {
+  font-size: 25px;
+  line-height: 31px;
+  padding: 5px 26px;
+  max-width: 88%;
+}
+
+/* Daily missions */
+#modalBackdrop .mission-row {
+  display: grid;
+  grid-template-columns: 54px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 10px;
+  margin: 9px 0;
+  background: linear-gradient(145deg, #fffaf0, #f4e4c4);
+  border: 2px solid #e6c68b;
+  border-radius: 17px;
+  box-shadow: 0 3px 0 #c49a5d;
+}
+
+#modalBackdrop .mission-row .shop-art {
+  width: 50px;
+  height: 50px;
+  border-radius: 15px;
+  background: linear-gradient(#fff4d4, #efd49b);
+  border: 2px solid #e5bd70;
+  font-size: 25px;
+}
+
+#modalBackdrop .mission-row .shop-title {
+  color: #713b19;
+  font-size: 16px;
+  line-height: 20px;
+}
+
+#modalBackdrop .mission-row .shop-desc {
+  color: #80634b;
+  font-size: 12px;
+  line-height: 17px;
+}
+
+#modalBackdrop .mission-progress {
+  height: 10px;
+  margin-top: 8px;
+  background: #dfd2b5;
+  border: 1px solid #cbb58d;
+  border-radius: 20px;
+}
+
+#modalBackdrop .mission-progress span {
+  background: linear-gradient(90deg, #a5df55, #55ad35);
+  border-radius: 20px;
+}
+
+#modalBackdrop .mission-reward {
+  margin-top: 7px;
+  color: #98611b;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+#modalBackdrop .mission-row .buy-btn {
+  min-width: 76px;
+  max-width: 100px;
+  font-size: 14px !important;
+  line-height: 17px !important;
+  white-space: normal;
+}
+
+#modalBackdrop .mission-row .buy-btn:disabled {
+  opacity: .65;
+  filter: grayscale(.7);
+}
+
+/* Shop */
+#modalBackdrop .shop-intro {
+  margin: 2px 0 8px;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+#modalBackdrop .shop-wallet {
+  gap: 9px;
+  margin: 8px 0 13px;
+}
+
+#modalBackdrop .shop-currency {
+  justify-content: center;
+  min-width: 105px;
+  padding: 3px 10px;
+  font-size: 19px;
+}
+
+#modalBackdrop .shop-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 7px;
+  margin: 10px 0 14px;
+}
+
+#modalBackdrop .shop-tab {
+  width: 100%;
+  min-width: 0;
+  height: 40px;
+  padding: 0 2px;
+  font-size: 15px;
+  line-height: 34px;
+  border-width: 0 12px;
+  border-image-width: 0 12px;
+}
+
+#modalBackdrop .shop-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px;
+}
+
+#modalBackdrop .shop-product {
+  min-width: 0;
+  padding: 11px 8px 12px;
+  gap: 7px;
+  border-radius: 17px;
+  background: linear-gradient(155deg, #fffdf5, #f3dfb5);
+  box-shadow: 0 4px 0 #bd9557;
+}
+
+#modalBackdrop .shop-product-icon {
+  width: 70px;
+  height: 70px;
+}
+
+#modalBackdrop .shop-product-icon img {
+  max-width: 57px;
+  max-height: 57px;
+}
+
+#modalBackdrop .shop-price {
+  font-size: 15px;
+  line-height: 22px;
+  padding: 0 9px;
+}
+
+#modalBackdrop .shop-product-name {
+  font-size: 16px;
+  line-height: 19px;
+}
+
+#modalBackdrop .shop-product-desc {
+  font-size: 12px;
+  line-height: 16px;
+  min-height: 32px;
+}
+
+#modalBackdrop .shop-product-action {
+  width: 100%;
+  min-height: 38px !important;
+  font-size: 14px !important;
+  line-height: 17px !important;
+  border-width: 17px 14px !important;
+  border-image-width: 17px 14px !important;
+}
+
+#modalBackdrop .modal-note {
+  padding: 8px 5px 2px;
+  font-size: 12px;
+  line-height: 17px;
+}
+
+@media (max-width: 380px) {
+  #modalBackdrop .mission-row {
+    grid-template-columns: 44px minmax(0, 1fr) auto;
+    gap: 7px;
+    padding: 10px 6px;
+  }
+
+  #modalBackdrop .mission-row .shop-art {
+    width: 42px;
+    height: 42px;
+  }
+
+  #modalBackdrop .mission-row .buy-btn {
+    min-width: 66px;
+    font-size: 12px !important;
+  }
+
+  #modalBackdrop .shop-tabs {
+    gap: 4px;
+  }
+
+  #modalBackdrop .shop-tab {
+    font-size: 13px;
+  }
+}
+
