@@ -41,7 +41,7 @@ html.hs-on .game-shell{padding:0!important;margin:0!important;max-width:none!imp
 .hs-board #board .cell:nth-child(odd){background:#ecd0a8!important}
 .hs-board #board .cell.selected{background:#ffe7a0!important;outline:3px solid #ffc83a;outline-offset:-3px}
 .hs-board #board .cell::before{display:none!important}
-.hs-board #board .cell:nth-child(60)::before{display:block!important;filter:none!important;box-shadow:none!important;border-radius:0!important;opacity:1!important;content:"";position:absolute;left:50%;bottom:-6px;width:106px;height:115px;transform:translateX(-50%);background:url(../ui/decoration/gate_keyhole_arch.png) no-repeat center/contain;pointer-events:none;z-index:0}
+.hs-board #board .cell:nth-child(60)::before{display:block!important;filter:none!important;box-shadow:none!important;border-radius:0!important;opacity:1!important;content:"";position:absolute;left:50%;bottom:-6px;width:106px;height:115px;transform:translateX(-50%);background:url(../UI/Decoration/gate_keyhole_arch.png) no-repeat center/contain;pointer-events:none;z-index:0}
 .hs-board #board .cell>*{position:relative;z-index:1}
 @media (prefers-reduced-motion:reduce){#hsStage button{transition:none}}
 
