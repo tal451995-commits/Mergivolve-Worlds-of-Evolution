@@ -3,13 +3,13 @@
 (function(){'use strict';var root=document.querySelector('.game-shell');if(!root||!document.getElementById('board'))return;
  var H=document.documentElement,$=function(s){return document.querySelector(s)},U='./assets/UI/';
  function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e}
- function img(p,alt){return'<img src="'+U+p+'" alt="'+(alt||'')+'" draggable="false">'}
+ function img(p,alt){p=p.replace(/^buttons\//,'Buttons/').replace(/^panels\//,'Panels/').replace(/^icons\//,'Icons/');return'<img src="'+U+p+'" alt="'+(alt||'')+'" draggable="false">'}
  function fire(sel){var b=$(sel);if(b)b.click()}
  var home=el('div');home.id='homeScreen';var st=el('div');st.id='hsStage';home.appendChild(st);root.insertBefore(home,root.firstChild);H.classList.add('hs-on');
  function btn(cls,art,label,sel){var b=el('button','hs-btn '+cls,img(art));b.type='button';b.setAttribute('aria-label',label);b.onclick=function(){fire(sel)};st.appendChild(b);return b}
  /* top: logo, avatar, cart */
  st.appendChild(el('div','hs-logo',img('banners/logo_mergivolve.png','Mergivolve')));
- btn('hs-avatar','buttons/btn_avatar.png','Settings','#settingsBtn');btn('hs-cart','buttons/btn_cart.png','Shop','#shopBtn');
+ btn('hs-avatar','Buttons/icon_avatar_player.png_1024_1024.png','Settings','#settingsBtn');btn('hs-cart','buttons/btn_cart.png','Shop','#shopBtn');
  /* resource pills: art + the game's own live number elements */
  function pill(cls,art,label){var b=el('button','hs-pill '+cls,img(art));b.type='button';b.setAttribute('aria-label',label);b.onclick=function(){fire('#shopBtn')};st.appendChild(b);return b}
  var pe=pill('hs-energy','panels/pill_energy_blank.png','Energy — open shop'),bar=el('div','hs-ebar'),en=el('div','hs-enum');
@@ -43,7 +43,7 @@
   [['coinsVal',68,29],['gemsVal',58,29]].forEach(function(c){var e=document.getElementById(c[0]);if(e&&e.parentElement){var L=(e.textContent||'').length;e.parentElement.style.fontSize=(L>=7?18:L>=5?23:29)+'px';e.style.fontSize=(L>=7?18:L>=5?23:29)+'px'}});
   (function(){var G=window.MergivolveGame,he=lang;if(!G||!G.missions)return;var M=G.missions(),T=function(k){return G.t(k)},done=M.filter(function(m){return m.done}).length;
    var q=document.getElementById('hsQT');if(q)q.textContent=he?'יעדים יומיים':'Daily Quests';
-   [0,1].forEach(function(i){var m=M[i],e=document.getElementById('hsQ'+(i+1));if(!e||!m)return;var ok=m.done||m.claimed;e.innerHTML=(ok?'<img src="'+U+'icons/quest_check.png" alt="">':'<i class="hs-cb"></i>')+'<span>'+m.title+' '+Math.min(m.val,m.goal)+'/'+m.goal+'</span>'});
+   [0,1].forEach(function(i){var m=M[i],e=document.getElementById('hsQ'+(i+1));if(!e||!m)return;var ok=m.done||m.claimed;e.innerHTML=(ok?'<img src="'+U+'Icons/quest_check.png" alt="">':'<i class="hs-cb"></i>')+'<span>'+m.title+' '+Math.min(m.val,m.goal)+'/'+m.goal+'</span>'});
    var c=document.getElementById('hsQC');if(c)c.textContent=done+'/'+M.length;
    var E=window.MERGIVOLVE_EVENTS&&window.MERGIVOLVE_EVENTS.current,end;if(E&&E.endsAt)end=new Date(E.endsAt).getTime();else{var d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()+((8-d.getDay())%7||7));end=d.getTime()}
    var ms=Math.max(0,end-Date.now()),dd=Math.floor(ms/864e5),hh=Math.floor(ms%864e5/36e5),mm=Math.floor(ms%36e5/6e4),et=document.getElementById('hsET');if(et)et.textContent=dd>0?dd+'d '+hh+'h':hh+'h '+mm+'m'})();
