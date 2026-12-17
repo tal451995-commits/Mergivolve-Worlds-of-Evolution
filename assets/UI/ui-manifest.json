@@ -1,0 +1,263 @@
+[
+ {
+  "file": "assets/ui/banners/banner_goal_progress_blank.png",
+  "role": "Goal Progress banner plate WITHOUT progress fill and numbers (milestone icons, tab title baked)",
+  "design_x": 0,
+  "design_y": 305,
+  "width": 736,
+  "height": 95,
+  "source": "assets/mergivolve/merge-home-shell.png (736x1403)"
+ },
+ {
+  "file": "assets/ui/banners/logo_mergivolve.png",
+  "role": "Brand logo with paw",
+  "design_x": 204,
+  "design_y": 11,
+  "width": 366,
+  "height": 95,
+  "source": "assets/mergivolve/merge-home-shell.png (736x1403)"
+ },
+ {
+  "file": "assets/ui/panels/frame_board_7x9.png",
+  "role": "Wooden board frame (pillars, yarn, border, pad, shelf); board interior transparent; button art baked underneath as underlay",
+  "design_x": 0,
+  "design_y": 388,
+  "width": 736,
+  "height": 914,
+  "source": "assets/mergivolve/merge-home-shell.png (736x1403)"
+ },
+ {
+  "file": "assets/ui/panels/card_event_dragons_lair.png",
+  "role": "Event card Dragon's Lair (text is event art; timer chip is sample data)",
+  "design_x": 24,
+  "design_y": 186,
+  "width": 315,
+  "height": 116,
+  "source": "assets/mergivolve/merge-home-shell.png (736x1403)"
+ },
+ {
+  "file": "assets/ui/panels/card_daily_quests.png",
+  "role": "Daily Quests card (sample text and timer baked)",
+  "design_x": 397,
+  "design_y": 186,
+  "width": 314,
+  "height": 116,
+  "source": "assets/mergivolve/merge-home-shell.png (736x1403)"
+ },
+ {
+  "file": "assets/ui/panels/panel_info_blank.png",
+  "role": "Info panel without text",
+  "design_x": 125,
+  "design_y": 1306,
+  "width": 488,
+  "height": 94,
+  "source": "assets/mergivolve/merge-home-shell.png (736x1403)"
+ },
+ {
+  "file": "assets/ui/panels/pill_energy_blank.png",
+  "role": "Energy pill: bolt + plus, empty track",
+  "design_x": 150,
+  "design_y": 103,
+  "width": 188,
+  "height": 45,
+  "source": "assets/mergivolve/merge-home-shell.png (736x1403)"
+ },
+ {
+  "file": "assets/ui/panels/pill_energy_tab_blank.png",
+  "role": "Tab under energy pill, no text",
+  "design_x": 194,
+  "design_y": 146,
+  "width": 82,
+  "height": 25,
+  "source": "assets/mergivolve/merge-home-shell.png (736x1403)"
+ },
+ {
+  "file": "assets/ui/panels/pill_coins_blank.png",
+  "role": "Coins pill, no number",
+  "design_x": 348,
+  "design_y": 106,
+  "width": 136,
+  "height": 54,
+  "source": "assets/mergivolve/merge-home-shell.png (736x1403)"
+ },
+ {
+  "file": "assets/ui/panels/pill_gems_blank.png",
+  "role": "Gems pill, no number",
+  "design_x": 493,
+  "design_y": 107,
+  "width": 124,
+  "height": 53,
+  "source": "assets/mergivolve/merge-home-shell.png (736x1403)"
+ },
+ {
+  "file": "assets/ui/buttons/btn_cart.png",
+  "role": "Shop / cart round button",
+  "design_x": 617,
+  "design_y": 25,
+  "width": 111,
+  "height": 115,
+  "source": "assets/mergivolve/merge-home-shell.png (736x1403)"
+ },
+ {
+  "file": "assets/ui/buttons/btn_avatar.png",
+  "role": "Avatar ring button",
+  "design_x": 8,
+  "design_y": 17,
+  "width": 139,
+  "height": 143,
+  "source": "assets/mergivolve/merge-home-shell.png (736x1403)"
+ },
+ {
+  "file": "assets/ui/buttons/btn_inventory.png",
+  "role": "Inventory button (label baked, English)",
+  "design_x": 122,
+  "design_y": 1184,
+  "width": 110,
+  "height": 88,
+  "source": "assets/mergivolve/merge-home-shell.png (736x1403)"
+ },
+ {
+  "file": "assets/ui/buttons/btn_daily_free.png",
+  "role": "Daily Free button (label baked)",
+  "design_x": 252,
+  "design_y": 1184,
+  "width": 234,
+  "height": 86,
+  "source": "assets/mergivolve/merge-home-shell.png (736x1403)"
+ },
+ {
+  "file": "assets/ui/buttons/btn_special_offer.png",
+  "role": "Special Offer button (label baked)",
+  "design_x": 505,
+  "design_y": 1184,
+  "width": 111,
+  "height": 88,
+  "source": "assets/mergivolve/merge-home-shell.png (736x1403)"
+ },
+ {
+  "file": "assets/ui/buttons/btn_bar_chest.png",
+  "role": "Bottom-left teal chest button",
+  "design_x": 15,
+  "design_y": 1317,
+  "width": 75,
+  "height": 86,
+  "source": "assets/mergivolve/merge-home-shell.png (736x1403)"
+ },
+ {
+  "file": "assets/ui/buttons/btn_bar_tool.png",
+  "role": "Bottom-right tool hex button",
+  "design_x": 628,
+  "design_y": 1316,
+  "width": 96,
+  "height": 87,
+  "source": "assets/mergivolve/merge-home-shell.png (736x1403)"
+ },
+ {
+  "file": "assets/ui/buttons/btn_goal_info.png",
+  "role": "\"i\" glyph of the goal banner",
+  "design_x": 6,
+  "design_y": 336,
+  "width": 34,
+  "height": 56,
+  "source": "assets/mergivolve/merge-home-shell.png (736x1403)"
+ },
+ {
+  "file": "assets/ui/buttons/btn_goal_close.png",
+  "role": "\"X\" glyph of the goal banner",
+  "design_x": 684,
+  "design_y": 336,
+  "width": 48,
+  "height": 56,
+  "source": "assets/mergivolve/merge-home-shell.png (736x1403)"
+ },
+ {
+  "file": "assets/ui/decoration/gate_keyhole_arch.png",
+  "role": "Locked keyhole gate (drawn on the bottom-centre cell)",
+  "design_x": 316,
+  "design_y": 1067,
+  "width": 110,
+  "height": 113,
+  "source": "assets/mergivolve/merge-home-shell.png (736x1403)"
+ },
+ {
+  "file": "assets/ui/icons/banner_milestone_coin.png",
+  "role": "Goal milestone coin icon (exact pixels, drawn above the live progress fill)",
+  "design_x": 404,
+  "design_y": 343,
+  "width": 29,
+  "height": 31,
+  "source": "assets/mergivolve/merge-home-shell.png (736x1403)"
+ },
+ {
+  "file": "assets/ui/icons/banner_milestone_gem.png",
+  "role": "Goal milestone gem icon (exact pixels, drawn above the live progress fill)",
+  "design_x": 505,
+  "design_y": 339,
+  "width": 33,
+  "height": 35,
+  "source": "assets/mergivolve/merge-home-shell.png (736x1403)"
+ },
+ {
+  "file": "assets/ui/menus/btn_green_9s.png",
+  "role": "9-slice green button for menus/world (label+icon removed, mirrored caps)",
+  "width": 230,
+  "height": 66,
+  "source": "see role"
+ },
+ {
+  "file": "assets/ui/menus/btn_blue_9s.png",
+  "role": "9-slice blue button (hue-shifted from the green one)",
+  "width": 230,
+  "height": 66,
+  "source": "see role"
+ },
+ {
+  "file": "assets/ui/menus/panel_cream_9s.png",
+  "role": "9-slice cream panel for menus/world sheets",
+  "width": 488,
+  "height": 94,
+  "source": "see role"
+ },
+ {
+  "file": "assets/ui/icons/pack/icon_egg_moss.png",
+  "role": "Icon pack: moss egg (native)",
+  "width": 389,
+  "height": 654,
+  "source": "see role"
+ },
+ {
+  "file": "assets/ui/icons/pack/icon_egg_ember.png",
+  "role": "Icon pack: ember egg (native)",
+  "width": 475,
+  "height": 630,
+  "source": "see role"
+ },
+ {
+  "file": "assets/ui/icons/banner_milestone_bolt.png",
+  "role": "Energy bolt (exact pixels from the design)",
+  "width": 41,
+  "height": 47,
+  "source": "see role"
+ },
+ {
+  "file": "assets/ui/panels/card_daily_quests_blank.png",
+  "role": "added in upgrade round",
+  "width": 314,
+  "height": 116,
+  "source": "see docs"
+ },
+ {
+  "file": "assets/ui/panels/card_event_dragons_lair_blank.png",
+  "role": "added in upgrade round",
+  "width": 315,
+  "height": 116,
+  "source": "see docs"
+ },
+ {
+  "file": "assets/ui/icons/quest_check.png",
+  "role": "added in upgrade round",
+  "width": 24,
+  "height": 19,
+  "source": "see docs"
+ }
+]
