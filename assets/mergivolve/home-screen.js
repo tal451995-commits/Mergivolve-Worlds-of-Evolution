@@ -1,7 +1,7 @@
 /* Home screen builder: real DOM components over the assets/ui library. Reuses the game's own live elements (energy/coins/gems/progress/board)
    and triggers the game's own buttons/handlers — no parallel systems. */
 (function(){'use strict';var root=document.querySelector('.game-shell');if(!root||!document.getElementById('board'))return;
- var H=document.documentElement,$=function(s){return document.querySelector(s)},U='./assets/ui/';
+ var H=document.documentElement,$=function(s){return document.querySelector(s)},U='./assets/UI/';
  function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e}
  function img(p,alt){return'<img src="'+U+p+'" alt="'+(alt||'')+'" draggable="false">'}
  function fire(sel){var b=$(sel);if(b)b.click()}
