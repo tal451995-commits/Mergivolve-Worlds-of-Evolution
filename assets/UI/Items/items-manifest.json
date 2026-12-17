@@ -1,0 +1,793 @@
+[
+ {
+  "file": "assets/ui/items/lightning_elixir_blue__A.png",
+  "role": "board item candidate (sheet A)",
+  "width": 239,
+  "height": 285,
+  "source": "1000223924.png",
+  "source_box": [
+   69,
+   44,
+   308,
+   329
+  ]
+ },
+ {
+  "file": "assets/ui/items/energy_potion_green__A.png",
+  "role": "board item candidate (sheet A)",
+  "width": 196,
+  "height": 289,
+  "source": "1000223924.png",
+  "source_box": [
+   413,
+   41,
+   609,
+   330
+  ]
+ },
+ {
+  "file": "assets/ui/items/vitality_brew_red__A.png",
+  "role": "board item candidate (sheet A)",
+  "width": 204,
+  "height": 288,
+  "source": "1000223924.png",
+  "source_box": [
+   735,
+   42,
+   939,
+   330
+  ]
+ },
+ {
+  "file": "assets/ui/items/mana_elixir_purple__A.png",
+  "role": "board item candidate (sheet A)",
+  "width": 193,
+  "height": 292,
+  "source": "1000223924.png",
+  "source_box": [
+   1059,
+   38,
+   1252,
+   330
+  ]
+ },
+ {
+  "file": "assets/ui/items/mystic_brew_galaxy__A.png",
+  "role": "board item candidate (sheet A)",
+  "width": 187,
+  "height": 276,
+  "source": "1000223924.png",
+  "source_box": [
+   95,
+   406,
+   282,
+   682
+  ]
+ },
+ {
+  "file": "assets/ui/items/egg_water__A.png",
+  "role": "board item candidate (sheet A)",
+  "width": 195,
+  "height": 258,
+  "source": "1000223924.png",
+  "source_box": [
+   413,
+   424,
+   608,
+   682
+  ]
+ },
+ {
+  "file": "assets/ui/items/egg_crystal__A.png",
+  "role": "board item candidate (sheet A)",
+  "width": 202,
+  "height": 260,
+  "source": "1000223924.png",
+  "source_box": [
+   734,
+   422,
+   936,
+   682
+  ]
+ },
+ {
+  "file": "assets/ui/items/egg_forest__A.png",
+  "role": "board item candidate (sheet A)",
+  "width": 206,
+  "height": 259,
+  "source": "1000223924.png",
+  "source_box": [
+   1053,
+   424,
+   1259,
+   683
+  ]
+ },
+ {
+  "file": "assets/ui/items/lightning_elixir_crown__B.png",
+  "role": "board item candidate (sheet B)",
+  "width": 195,
+  "height": 242,
+  "source": "1000223923.png",
+  "source_box": [
+   25,
+   65,
+   220,
+   307
+  ]
+ },
+ {
+  "file": "assets/ui/items/energy_potion_yellow__B.png",
+  "role": "board item candidate (sheet B)",
+  "width": 187,
+  "height": 237,
+  "source": "1000223923.png",
+  "source_box": [
+   248,
+   69,
+   435,
+   306
+  ]
+ },
+ {
+  "file": "assets/ui/items/vitality_brew_pink__B.png",
+  "role": "board item candidate (sheet B)",
+  "width": 176,
+  "height": 238,
+  "source": "1000223923.png",
+  "source_box": [
+   474,
+   69,
+   650,
+   307
+  ]
+ },
+ {
+  "file": "assets/ui/items/mana_elixir_purple__B.png",
+  "role": "board item candidate (sheet B)",
+  "width": 157,
+  "height": 240,
+  "source": "1000223923.png",
+  "source_box": [
+   703,
+   67,
+   860,
+   307
+  ]
+ },
+ {
+  "file": "assets/ui/items/flower_bag__B.png",
+  "role": "board item candidate (sheet B)",
+  "width": 208,
+  "height": 207,
+  "source": "1000223923.png",
+  "source_box": [
+   898,
+   96,
+   1106,
+   303
+  ]
+ },
+ {
+  "file": "assets/ui/items/treasure_chest__B.png",
+  "role": "board item candidate (sheet B)",
+  "width": 196,
+  "height": 218,
+  "source": "1000223923.png",
+  "source_box": [
+   1125,
+   82,
+   1321,
+   300
+  ]
+ },
+ {
+  "file": "assets/ui/items/egg_spotted__B.png",
+  "role": "board item candidate (sheet B)",
+  "width": 173,
+  "height": 229,
+  "source": "1000223923.png",
+  "source_box": [
+   36,
+   431,
+   209,
+   660
+  ]
+ },
+ {
+  "file": "assets/ui/items/egg_forest__B.png",
+  "role": "board item candidate (sheet B)",
+  "width": 179,
+  "height": 229,
+  "source": "1000223923.png",
+  "source_box": [
+   253,
+   431,
+   432,
+   660
+  ]
+ },
+ {
+  "file": "assets/ui/items/egg_water_wave__B.png",
+  "role": "board item candidate (sheet B)",
+  "width": 175,
+  "height": 229,
+  "source": "1000223923.png",
+  "source_box": [
+   474,
+   431,
+   649,
+   660
+  ]
+ },
+ {
+  "file": "assets/ui/items/egg_crystal__B.png",
+  "role": "board item candidate (sheet B)",
+  "width": 175,
+  "height": 229,
+  "source": "1000223923.png",
+  "source_box": [
+   694,
+   431,
+   869,
+   660
+  ]
+ },
+ {
+  "file": "assets/ui/items/egg_nebula__B.png",
+  "role": "board item candidate (sheet B)",
+  "width": 175,
+  "height": 229,
+  "source": "1000223923.png",
+  "source_box": [
+   913,
+   431,
+   1088,
+   660
+  ]
+ },
+ {
+  "file": "assets/ui/items/egg_star__B.png",
+  "role": "board item candidate (sheet B)",
+  "width": 179,
+  "height": 229,
+  "source": "1000223923.png",
+  "source_box": [
+   1133,
+   431,
+   1312,
+   660
+  ]
+ },
+ {
+  "file": "assets/ui/items/game_board_empty__C.png",
+  "role": "board item candidate (sheet C)",
+  "width": 182,
+  "height": 214,
+  "source": "1000223922.png",
+  "source_box": [
+   22,
+   14,
+   204,
+   228
+  ]
+ },
+ {
+  "file": "assets/ui/items/shop_button_cart__C.png",
+  "role": "board item candidate (sheet C)",
+  "width": 104,
+  "height": 106,
+  "source": "1000223922.png",
+  "source_box": [
+   251,
+   44,
+   355,
+   150
+  ]
+ },
+ {
+  "file": "assets/ui/items/keyhole_arch_gate__C.png",
+  "role": "board item candidate (sheet C)",
+  "width": 106,
+  "height": 115,
+  "source": "1000223922.png",
+  "source_box": [
+   420,
+   36,
+   526,
+   151
+  ]
+ },
+ {
+  "file": "assets/ui/items/dragon_claw__C.png",
+  "role": "board item candidate (sheet C)",
+  "width": 99,
+  "height": 109,
+  "source": "1000223922.png",
+  "source_box": [
+   594,
+   41,
+   693,
+   150
+  ]
+ },
+ {
+  "file": "assets/ui/items/logo_mergivolve__C.png",
+  "role": "board item candidate (sheet C)",
+  "width": 219,
+  "height": 65,
+  "source": "1000223922.png",
+  "source_box": [
+   738,
+   61,
+   957,
+   126
+  ]
+ },
+ {
+  "file": "assets/ui/items/coin_stack__C.png",
+  "role": "board item candidate (sheet C)",
+  "width": 151,
+  "height": 125,
+  "source": "1000223922.png",
+  "source_box": [
+   977,
+   34,
+   1128,
+   159
+  ]
+ },
+ {
+  "file": "assets/ui/items/gems_pile__C.png",
+  "role": "board item candidate (sheet C)",
+  "width": 153,
+  "height": 102,
+  "source": "1000223922.png",
+  "source_box": [
+   1160,
+   50,
+   1313,
+   152
+  ]
+ },
+ {
+  "file": "assets/ui/items/chest_wooden__C.png",
+  "role": "board item candidate (sheet C)",
+  "width": 117,
+  "height": 109,
+  "source": "1000223922.png",
+  "source_box": [
+   46,
+   246,
+   163,
+   355
+  ]
+ },
+ {
+  "file": "assets/ui/items/chest_purple__C.png",
+  "role": "board item candidate (sheet C)",
+  "width": 120,
+  "height": 113,
+  "source": "1000223922.png",
+  "source_box": [
+   234,
+   242,
+   354,
+   355
+  ]
+ },
+ {
+  "file": "assets/ui/items/chest_teal__C.png",
+  "role": "board item candidate (sheet C)",
+  "width": 116,
+  "height": 109,
+  "source": "1000223922.png",
+  "source_box": [
+   425,
+   246,
+   541,
+   355
+  ]
+ },
+ {
+  "file": "assets/ui/items/chest_rainbow__C.png",
+  "role": "board item candidate (sheet C)",
+  "width": 122,
+  "height": 133,
+  "source": "1000223922.png",
+  "source_box": [
+   612,
+   224,
+   734,
+   357
+  ]
+ },
+ {
+  "file": "assets/ui/items/power_drill_with_bracket__C.png",
+  "role": "board item candidate (sheet C)",
+  "width": 137,
+  "height": 148,
+  "source": "1000223922.png",
+  "source_box": [
+   786,
+   209,
+   923,
+   357
+  ]
+ },
+ {
+  "file": "assets/ui/items/toolbox_with_bracket__C.png",
+  "role": "board item candidate (sheet C)",
+  "width": 138,
+  "height": 148,
+  "source": "1000223922.png",
+  "source_box": [
+   983,
+   209,
+   1121,
+   357
+  ]
+ },
+ {
+  "file": "assets/ui/items/coffee_mug__C.png",
+  "role": "board item candidate (sheet C)",
+  "width": 89,
+  "height": 124,
+  "source": "1000223922.png",
+  "source_box": [
+   1199,
+   232,
+   1288,
+   356
+  ]
+ },
+ {
+  "file": "assets/ui/items/egg_spotted__C.png",
+  "role": "board item candidate (sheet C)",
+  "width": 94,
+  "height": 124,
+  "source": "1000223922.png",
+  "source_box": [
+   57,
+   410,
+   151,
+   534
+  ]
+ },
+ {
+  "file": "assets/ui/items/egg_forest__C.png",
+  "role": "board item candidate (sheet C)",
+  "width": 105,
+  "height": 124,
+  "source": "1000223922.png",
+  "source_box": [
+   241,
+   410,
+   346,
+   534
+  ]
+ },
+ {
+  "file": "assets/ui/items/egg_water_wave__C.png",
+  "role": "board item candidate (sheet C)",
+  "width": 95,
+  "height": 124,
+  "source": "1000223922.png",
+  "source_box": [
+   436,
+   410,
+   531,
+   534
+  ]
+ },
+ {
+  "file": "assets/ui/items/egg_crystal__C.png",
+  "role": "board item candidate (sheet C)",
+  "width": 94,
+  "height": 122,
+  "source": "1000223922.png",
+  "source_box": [
+   626,
+   411,
+   720,
+   533
+  ]
+ },
+ {
+  "file": "assets/ui/items/egg_nebula__C.png",
+  "role": "board item candidate (sheet C)",
+  "width": 94,
+  "height": 123,
+  "source": "1000223922.png",
+  "source_box": [
+   814,
+   410,
+   908,
+   533
+  ]
+ },
+ {
+  "file": "assets/ui/items/egg_star__C.png",
+  "role": "board item candidate (sheet C)",
+  "width": 94,
+  "height": 123,
+  "source": "1000223922.png",
+  "source_box": [
+   1003,
+   410,
+   1097,
+   533
+  ]
+ },
+ {
+  "file": "assets/ui/items/egg_teal_spot__C.png",
+  "role": "board item candidate (sheet C)",
+  "width": 95,
+  "height": 124,
+  "source": "1000223922.png",
+  "source_box": [
+   1190,
+   409,
+   1285,
+   533
+  ]
+ },
+ {
+  "file": "assets/ui/items/coin_gold__C.png",
+  "role": "board item candidate (sheet C)",
+  "width": 96,
+  "height": 100,
+  "source": "1000223922.png",
+  "source_box": [
+   48,
+   598,
+   144,
+   698
+  ]
+ },
+ {
+  "file": "assets/ui/items/gems_pink__C.png",
+  "role": "board item candidate (sheet C)",
+  "width": 109,
+  "height": 100,
+  "source": "1000223922.png",
+  "source_box": [
+   206,
+   602,
+   315,
+   702
+  ]
+ },
+ {
+  "file": "assets/ui/items/lightning_elixir__C.png",
+  "role": "board item candidate (sheet C)",
+  "width": 95,
+  "height": 119,
+  "source": "1000223922.png",
+  "source_box": [
+   378,
+   588,
+   473,
+   707
+  ]
+ },
+ {
+  "file": "assets/ui/items/energy_potion_orange__C.png",
+  "role": "board item candidate (sheet C)",
+  "width": 82,
+  "height": 119,
+  "source": "1000223922.png",
+  "source_box": [
+   548,
+   588,
+   630,
+   707
+  ]
+ },
+ {
+  "file": "assets/ui/items/mana_elixir__C.png",
+  "role": "board item candidate (sheet C)",
+  "width": 80,
+  "height": 119,
+  "source": "1000223922.png",
+  "source_box": [
+   714,
+   588,
+   794,
+   707
+  ]
+ },
+ {
+  "file": "assets/ui/items/avatar_portrait__C.png",
+  "role": "board item candidate (sheet C)",
+  "width": 113,
+  "height": 123,
+  "source": "1000223922.png",
+  "source_box": [
+   862,
+   583,
+   975,
+   706
+  ]
+ },
+ {
+  "file": "assets/ui/items/monster_red_cyclops__C.png",
+  "role": "board item candidate (sheet C)",
+  "width": 104,
+  "height": 122,
+  "source": "1000223922.png",
+  "source_box": [
+   1035,
+   585,
+   1139,
+   707
+  ]
+ },
+ {
+  "file": "assets/ui/items/kitten_blue__C.png",
+  "role": "board item candidate (sheet C)",
+  "width": 116,
+  "height": 122,
+  "source": "1000223922.png",
+  "source_box": [
+   1190,
+   585,
+   1306,
+   707
+  ]
+ },
+ {
+  "file": "assets/ui/items/gems_cluster__D.png",
+  "role": "board item candidate (sheet D)",
+  "width": 168,
+  "height": 120,
+  "source": "1000223921.png",
+  "source_box": [
+   25,
+   305,
+   193,
+   425
+  ]
+ },
+ {
+  "file": "assets/ui/items/coin_stacks__D.png",
+  "role": "board item candidate (sheet D)",
+  "width": 172,
+  "height": 154,
+  "source": "1000223921.png",
+  "source_box": [
+   212,
+   283,
+   384,
+   437
+  ]
+ },
+ {
+  "file": "assets/ui/items/egg_teal_spot__D.png",
+  "role": "board item candidate (sheet D)",
+  "width": 138,
+  "height": 178,
+  "source": "1000223921.png",
+  "source_box": [
+   416,
+   273,
+   554,
+   451
+  ]
+ },
+ {
+  "file": "assets/ui/items/egg_spiral_galaxy__D.png",
+  "role": "board item candidate (sheet D)",
+  "width": 140,
+  "height": 180,
+  "source": "1000223921.png",
+  "source_box": [
+   604,
+   272,
+   744,
+   452
+  ]
+ },
+ {
+  "file": "assets/ui/items/egg_water_spiral__D.png",
+  "role": "board item candidate (sheet D)",
+  "width": 136,
+  "height": 180,
+  "source": "1000223921.png",
+  "source_box": [
+   794,
+   272,
+   930,
+   452
+  ]
+ },
+ {
+  "file": "assets/ui/items/teal_box__D.png",
+  "role": "board item candidate (sheet D)",
+  "width": 159,
+  "height": 154,
+  "source": "1000223921.png",
+  "source_box": [
+   971,
+   284,
+   1130,
+   438
+  ]
+ },
+ {
+  "file": "assets/ui/items/magic_scarf__D.png",
+  "role": "board item candidate (sheet D)",
+  "width": 145,
+  "height": 168,
+  "source": "1000223921.png",
+  "source_box": [
+   1166,
+   274,
+   1311,
+   442
+  ]
+ },
+ {
+  "file": "assets/ui/items/energy_potion_green_hires_native.png",
+  "role": "high-res item (native 1024 source, real alpha)",
+  "width": 528,
+  "height": 801,
+  "source": "1000223925.png",
+  "source_box": [
+   247,
+   129,
+   775,
+   930
+  ]
+ },
+ {
+  "file": "assets/ui/items/energy_potion_green_hires_384.png",
+  "role": "same item downscaled for board use",
+  "width": 253,
+  "height": 384,
+  "source": "1000223925.png",
+  "source_box": null
+ },
+ {
+  "file": "assets/ui/items/vitality_brew_pink_hires_native.png",
+  "role": "high-res item (native 1024 source, real alpha)",
+  "width": 677,
+  "height": 873,
+  "source": "1000223927.png",
+  "source_box": [
+   169,
+   101,
+   846,
+   974
+  ]
+ },
+ {
+  "file": "assets/ui/items/vitality_brew_pink_hires_384.png",
+  "role": "same item downscaled for board use",
+  "width": 298,
+  "height": 384,
+  "source": "1000223927.png",
+  "source_box": null
+ },
+ {
+  "file": "assets/ui/items/lightning_elixir_crown_hires_native.png",
+  "role": "high-res item (native 1024 source, real alpha)",
+  "width": 666,
+  "height": 830,
+  "source": "1000223926.png",
+  "source_box": [
+   179,
+   116,
+   845,
+   946
+  ]
+ },
+ {
+  "file": "assets/ui/items/lightning_elixir_crown_hires_384.png",
+  "role": "same item downscaled for board use",
+  "width": 308,
+  "height": 384,
+  "source": "1000223926.png",
+  "source_box": null
+ }
+]
