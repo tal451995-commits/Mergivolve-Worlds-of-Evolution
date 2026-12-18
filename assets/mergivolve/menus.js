@@ -15,7 +15,7 @@
   'boost-lucky':[I+'vitality_brew_pink__B.png','close'],
   'boost-coins':[I+'coin_stack__C.png','exact'],
   'boost-magnet':[I+'mana_elixir_purple__B.png','needs-icon'],
-  'boost-seed':[UI+'Icons/pack/icon_egg_moss.png','close'],
+  'boost-seed':[UI+'Buttons/icon_egg_moss.png_1024_1024.png','close'],
   'boost-hammer':[UI+'Buttons/btn_bar_tool.png','needs-icon'],
   'boost-maker':[I+'egg_forest__B.png','close'],
 
@@ -32,7 +32,7 @@
   'fx-petal':[I+'flower_bag__B.png','close'],
   'fx-crystal':[I+'gems_pile__C.png','exact'],
   'fx-rainbow':[I+'gems_cluster__D.png','close'],
-  'fx-meteor':[UI+'Icons/pack/icon_egg_ember.png','close'],
+  'fx-meteor':[UI+'Buttons/icon_egg_ember.png_1024_1024.png','close'],
 
   'aura-gold':[I+'egg_star__B.png','close'],
   'aura-moon':[I+'egg_nebula__B.png','close'],
