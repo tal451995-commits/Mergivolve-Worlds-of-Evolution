@@ -829,7 +829,70 @@ function findMergePair(){for(let i=0;i<state.board.length;i++){const a=state.boa
 function canAffordShopItem(item){return item.currency==='gems'?state.gems>=item.price:state.coins>=item.price}
 function canUseShopItem(item){if(item.kind==='cosmetic')return true;switch(item.effect){case'energy':return state.energy<ENERGY_MAX;case'magnet':return !!findMergePair();case'hammer':{const chosen=selected===null?null:state.board[selected];return !!(chosen&&chosen.level<(chosen.type==='gen'?MAX_GEN:MAX_ITEM))}case'wildSeed':case'maker':return firstEmpty()>=0;default:return true}}
 function shopPrice(item){return (item.currency==='gems'?'💎 ':'🪙 ')+fmt(item.price)}
-function shopModal(filter){if(filter)activeShopTab=filter;const cats=[{id:'all',label:storeText('all')},{id:'boost',label:storeText('boost')},{id:'boards',label:storeText('boards')},{id:'looks',label:storeText('looks')},{id:'effects',label:storeText('effects')},{id:'companion',label:storeText('companion')}];if(!cats.some(c=>c.id===activeShopTab))activeShopTab='all';const tabs=cats.map(c=>'<button class="shop-tab '+(activeShopTab===c.id?'active':'')+'" data-shop-tab="'+c.id+'">'+c.label+'</button>').join('');const products=SHOP_ITEMS.filter(it=>activeShopTab==='all'||it.category===activeShopTab).map(it=>{const owns=state.ownedItems.includes(it.id);const equipped=it.kind==='cosmetic'&&owns&&state.equipped[it.slot]===it.value;const usable=canUseShopItem(it);const canPay=canAffordShopItem(it);let label,disabled=false,ownedClass='';if(it.kind==='cosmetic'){if(equipped){label='✓ '+storeText('equippedItem');disabled=true;ownedClass=' owned'}else if(owns){label=storeText('equipItem');ownedClass=' owned'}else{label=storeText('buyItem')+' · '+shopPrice(it);disabled=!canPay}}else{label=usable?storeText('buyItem')+' · '+shopPrice(it):storeText('shopUnavailable');disabled=!usable||!canPay}return '<article class="shop-product"><div class="shop-product-top"><span class="shop-product-icon">'+it.icon+'</span><span class="shop-price '+(it.currency==='gems'?'gem':'')+'">'+shopPrice(it)+'</span></div><div class="shop-product-name">'+it.name[lang]+'</div><div class="shop-product-desc">'+it.desc[lang]+'</div><button class="shop-product-action'+ownedClass+'" data-shop-item="'+it.id+'" '+(disabled?'disabled':'')+'>'+label+'</button></article>'}).join('');const currency='<div class="shop-wallet"><span>'+storeText('wallet')+'</span><span class="shop-currency">🪙 '+fmt(state.coins)+'</span><span class="shop-currency">💎 '+fmt(state.gems)+'</span></div>';openModal(storeText('shopTitle'),'<p class="shop-intro">'+storeText('shopIntro')+'</p>'+currency+'<div class="shop-tabs">'+tabs+'</div><div class="shop-grid">'+(products||'<div class="shop-empty">—</div>')+'</div><div class="modal-note">'+storeText('tabHint')+'</div>')}
+
+function shopModal(filter){
+ if(filter)activeShopTab=filter;
+ const cats=[
+  {id:'all',label:storeText('all')},
+  {id:'boost',label:storeText('boost')},
+  {id:'boards',label:storeText('boards')},
+  {id:'looks',label:storeText('looks')},
+  {id:'effects',label:storeText('effects')},
+  {id:'companion',label:storeText('companion')},
+  {id:'gems',label:lang==='he'?'💎 חבילות יהלומים':'💎 Gem Packs'}
+ ];
+ if(!cats.some(c=>c.id===activeShopTab))activeShopTab='all';
+
+ const tabs=cats.map(c=>
+  '<button class="shop-tab '+(activeShopTab===c.id?'active':'')+'" data-shop-tab="'+c.id+'">'+c.label+'</button>'
+ ).join('');
+
+ const items=SHOP_ITEMS.filter(it=>
+  activeShopTab==='all'||it.category===activeShopTab
+ ).map(it=>{
+  const owns=state.ownedItems.includes(it.id);
+  const equipped=it.kind==='cosmetic'&&owns&&state.equipped[it.slot]===it.value;
+  const usable=canUseShopItem(it);
+  const canPay=canAffordShopItem(it);
+  let label,disabled=false,ownedClass='';
+  if(it.kind==='cosmetic'){
+   if(equipped){
+    label='✓ '+storeText('equippedItem');
+    disabled=true;
+    ownedClass=' owned';
+   }else if(owns){
+    label=storeText('equipItem');
+    ownedClass=' owned';
+   }else{
+    label=storeText('buyItem')+' · '+shopPrice(it);
+    disabled=!canPay;
+   }
+  }else{
+   label=usable?storeText('buyItem')+' · '+shopPrice(it):storeText('shopUnavailable');
+   disabled=!usable||!canPay;
+  }
+  return '<article class="shop-product"><div class="shop-product-top"><span class="shop-product-icon">'+it.icon+'</span><span class="shop-price '+(it.currency==='gems'?'gem':'')+'">'+shopPrice(it)+'</span></div><div class="shop-product-name">'+it.name[lang]+'</div><div class="shop-product-desc">'+it.desc[lang]+'</div><button class="shop-product-action'+ownedClass+'" data-shop-item="'+it.id+'" '+(disabled?'disabled':'')+'>'+label+'</button></article>';
+ }).join('');
+
+ const gemPacks=Object.entries(DEMO_GEM_PACKS).map(([id,p])=>
+  '<article class="shop-product"><div class="shop-product-top"><span class="shop-product-icon">💎</span><span class="shop-price gem">'+p.price+'</span></div><div class="shop-product-name">'+p.name[lang]+'</div><div class="shop-product-desc">'+(lang==='he'?'קבלת '+fmt(p.gems)+' יהלומים לחשבון המשחק':'Receive '+fmt(p.gems)+' gems in your game account')+'</div><button class="shop-product-action" data-demo-gem-pack="'+id+'">'+(lang==='he'?'בחירת חבילה':'Choose Pack')+'</button></article>'
+ ).join('');
+
+ const products=activeShopTab==='gems'?gemPacks:
+  activeShopTab==='all'?items+gemPacks:items;
+
+ const currency='<div class="shop-wallet"><span>'+storeText('wallet')+'</span><span class="shop-currency">🪙 '+fmt(state.coins)+'</span><span class="shop-currency">💎 '+fmt(state.gems)+'</span></div>';
+
+ openModal(
+  storeText('shopTitle'),
+  '<p class="shop-intro">'+storeText('shopIntro')+'</p>'+
+  currency+
+  '<div class="shop-tabs">'+tabs+'</div>'+
+  '<div class="shop-grid">'+(products||'<div class="shop-empty">—</div>')+'</div>'+
+  '<div class="modal-note">'+storeText('tabHint')+'</div>'
+ );
+}
+
 function shopItemAction(id){
   const item=SHOP_ITEMS.find(it=>it.id===id);
   if(!item)return;
