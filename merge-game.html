@@ -822,17 +822,135 @@ function canAffordShopItem(item){return item.currency==='gems'?state.gems>=item.
 function canUseShopItem(item){if(item.kind==='cosmetic')return true;switch(item.effect){case'energy':return state.energy<ENERGY_MAX;case'magnet':return !!findMergePair();case'hammer':{const chosen=selected===null?null:state.board[selected];return !!(chosen&&chosen.level<(chosen.type==='gen'?MAX_GEN:MAX_ITEM))}case'wildSeed':case'maker':return firstEmpty()>=0;default:return true}}
 function shopPrice(item){return (item.currency==='gems'?'💎 ':'🪙 ')+fmt(item.price)}
 function shopModal(filter){if(filter)activeShopTab=filter;const cats=[{id:'all',label:storeText('all')},{id:'boost',label:storeText('boost')},{id:'boards',label:storeText('boards')},{id:'looks',label:storeText('looks')},{id:'effects',label:storeText('effects')},{id:'companion',label:storeText('companion')}];if(!cats.some(c=>c.id===activeShopTab))activeShopTab='all';const tabs=cats.map(c=>'<button class="shop-tab '+(activeShopTab===c.id?'active':'')+'" data-shop-tab="'+c.id+'">'+c.label+'</button>').join('');const products=SHOP_ITEMS.filter(it=>activeShopTab==='all'||it.category===activeShopTab).map(it=>{const owns=state.ownedItems.includes(it.id);const equipped=it.kind==='cosmetic'&&owns&&state.equipped[it.slot]===it.value;const usable=canUseShopItem(it);const canPay=canAffordShopItem(it);let label,disabled=false,ownedClass='';if(it.kind==='cosmetic'){if(equipped){label='✓ '+storeText('equippedItem');disabled=true;ownedClass=' owned'}else if(owns){label=storeText('equipItem');ownedClass=' owned'}else{label=storeText('buyItem')+' · '+shopPrice(it);disabled=!canPay}}else{label=usable?storeText('buyItem')+' · '+shopPrice(it):storeText('shopUnavailable');disabled=!usable||!canPay}return '<article class="shop-product"><div class="shop-product-top"><span class="shop-product-icon">'+it.icon+'</span><span class="shop-price '+(it.currency==='gems'?'gem':'')+'">'+shopPrice(it)+'</span></div><div class="shop-product-name">'+it.name[lang]+'</div><div class="shop-product-desc">'+it.desc[lang]+'</div><button class="shop-product-action'+ownedClass+'" data-shop-item="'+it.id+'" '+(disabled?'disabled':'')+'>'+label+'</button></article>'}).join('');const currency='<div class="shop-wallet"><span>'+storeText('wallet')+'</span><span class="shop-currency">🪙 '+fmt(state.coins)+'</span><span class="shop-currency">💎 '+fmt(state.gems)+'</span></div>';openModal(storeText('shopTitle'),'<p class="shop-intro">'+storeText('shopIntro')+'</p>'+currency+'<div class="shop-tabs">'+tabs+'</div><div class="shop-grid">'+(products||'<div class="shop-empty">—</div>')+'</div><div class="modal-note">'+storeText('tabHint')+'</div>')}
-function shopItemAction(id){const item=SHOP_ITEMS.find(it=>it.id===id);if(!item)return;const owns=state.ownedItems.includes(item.id);if(item.kind==='cosmetic'){if(!owns&&!canAffordShopItem(item)){showToast(storeText('notEnoughFunds'));return}if(owns){state.equipped[item.slot]=item.value;save();render();playSfx('pop');showToast(storeText('itemEquipped'));shopModal(activeShopTab);return}if(item.currency==='gems')state.gems-=item.price;else state.coins-=item.price;state.ownedItems.push(item.id);state.equipped[item.slot]=item.value;save();render();playSfx('pop');showToast(storeText('itemBought'));shopModal(activeShopTab);return}
- if(!canUseShopItem(item)){if(item.effect==='energy')showToast(storeText('energyFull'));else if(item.effect==='magnet')showToast(storeText('needPair'));else if(item.effect==='hammer')showToast(storeText('needSelection'));else showToast(storeText('needSpace'));return}if(!canAffordShopItem(item)){showToast(storeText('notEnoughFunds'));return}
- if(item.currency==='gems')state.gems-=item.price;else state.coins-=item.price;
- const effect=item.effect;if(effect==='magnet'){const pair=findMergePair();if(!pair){if(item.currency==='gems')state.gems+=item.price;else state.coins+=item.price;showToast(storeText('needPair'));shopModal(activeShopTab);return}selected=null;save();closeModal();mergeAt(pair[0],pair[1]);playSfx('merge');showToast(storeText('magnetUsed'));return}
- if(effect==='energy'){state.energy=Math.min(ENERGY_MAX,state.energy+40);if(state.energy===ENERGY_MAX)state.lastEnergyAt=Date.now();save();render();playSfx('pop');showToast(storeText('energyUsed'))}
- else if(effect==='lucky'){state.boosters.luckySummons+=3;save();render();playSfx('pop');showToast(storeText('luckyUsed'))}
- else if(effect==='coinRush'){state.boosters.coinRush+=5;save();render();playSfx('pop');showToast(storeText('coinRushUsed'))}
- else if(effect==='wildSeed'){const slot=firstEmpty();state.board[slot]={type:'wild',level:2};state.summons++;addXp(1);save();render();playSfx('pop');playBoardAction(slot,false,'leaf');showToast(storeText('wildSeedUsed'))}
- else if(effect==='maker'){const slot=firstEmpty();state.board[slot]={type:'gen',level:1};save();render();playSfx('pop');playBoardAction(slot,false,'leaf');showToast(storeText('makerBought'))}
- else if(effect==='hammer'){const slot=selected;const chosen=state.board[slot];if(!chosen){if(item.currency==='gems')state.gems+=item.price;else state.coins+=item.price;showToast(storeText('needSelection'));shopModal(activeShopTab);return}if(chosen.level>=(chosen.type==='gen'?MAX_GEN:MAX_ITEM)){if(item.currency==='gems')state.gems+=item.price;else state.coins+=item.price;showToast(t('maxLevel'));shopModal(activeShopTab);return}state.board[slot]=mergedBoardItem(chosen);evoDiscover(state.board[slot],'h'+Date.now()+':'+slot);if(chosen.type==='gen')state.genUpgrades++;state.xp+=2;selected=null;save();render();playSfx('merge');playBoardAction(slot,true,(state.equipped&&state.equipped.mergeFx)||'leaf');showToast(storeText('hammerUsed'))}
- shopModal(activeShopTab)}
+function shopItemAction(id){
+  const item=SHOP_ITEMS.find(it=>it.id===id);
+  if(!item)return;
+
+  const owns=state.ownedItems.includes(item.id);
+
+  // Cosmetic items
+  if(item.kind==='cosmetic'){
+    if(owns){
+      state.equipped[item.slot]=item.value;
+      save();
+      render();
+      playSfx('pop');
+      showToast(storeText('itemEquipped'));
+      shopModal(activeShopTab);
+      return;
+    }
+
+    if(!canAffordShopItem(item)){
+      showToast(storeText('notEnoughFunds'));
+      return;
+    }
+
+    if(item.currency==='gems')state.gems-=item.price;
+    else state.coins-=item.price;
+
+    state.ownedItems.push(item.id);
+    state.equipped[item.slot]=item.value;
+
+    save();
+    render();
+    playSfx('pop');
+    showToast(storeText('itemBought'));
+    shopModal(activeShopTab);
+    return;
+  }
+
+  // Validate the effect before charging the player
+  const effect=item.effect;
+  const pair=effect==='magnet'?findMergePair():null;
+  const slot=firstEmpty();
+  const chosen=effect==='hammer'&&selected!==null
+    ?state.board[selected]:null;
+
+  const validEffects=[
+    'energy','lucky','coinRush',
+    'magnet','wildSeed','hammer','maker'
+  ];
+
+  if(!validEffects.includes(effect)){
+    showToast('המוצר עדיין לא פעיל במשחק');
+    return;
+  }
+
+  if(!canUseShopItem(item)){
+    if(effect==='energy')showToast(storeText('energyFull'));
+    else if(effect==='magnet')showToast(storeText('needPair'));
+    else if(effect==='hammer')showToast(storeText('needSelection'));
+    else showToast(storeText('needSpace'));
+    return;
+  }
+
+  if(!canAffordShopItem(item)){
+    showToast(storeText('notEnoughFunds'));
+    return;
+  }
+
+  // Charge only after all checks passed
+  if(item.currency==='gems')state.gems-=item.price;
+  else state.coins-=item.price;
+
+  switch(effect){
+
+    case 'magnet':
+      selected=null;
+      save();
+      closeModal();
+      mergeAt(pair[0],pair[1]);
+      playSfx('merge');
+      showToast(storeText('magnetUsed'));
+      return;
+
+    case 'energy':
+      state.energy=Math.min(ENERGY_MAX,state.energy+40);
+      if(state.energy===ENERGY_MAX)state.lastEnergyAt=Date.now();
+      showToast(storeText('energyUsed'));
+      break;
+
+    case 'lucky':
+      state.boosters.luckySummons+=3;
+      showToast(storeText('luckyUsed'));
+      break;
+
+    case 'coinRush':
+      state.boosters.coinRush+=5;
+      showToast(storeText('coinRushUsed'));
+      break;
+
+    case 'wildSeed':
+      state.board[slot]={type:'wild',level:2};
+      state.summons++;
+      addXp(1);
+      playBoardAction(slot,false,'leaf');
+      showToast(storeText('wildSeedUsed'));
+      break;
+
+    case 'maker':
+      state.board[slot]={type:'gen',level:1};
+      playBoardAction(slot,false,'leaf');
+      showToast(storeText('makerBought'));
+      break;
+
+    case 'hammer':
+      state.board[selected]=mergedBoardItem(chosen);
+      evoDiscover(state.board[selected],'h'+Date.now()+':'+selected);
+      if(chosen.type==='gen')state.genUpgrades++;
+      state.xp+=2;
+      playBoardAction(selected,true,(state.equipped&&state.equipped.mergeFx)||'leaf');
+      selected=null;
+      playSfx('merge');
+      showToast(storeText('hammerUsed'));
+      break;
+  }
+
+  save();
+  render();
+  playSfx('pop');
+  shopModal(activeShopTab);
+}
 
 function missionDefs(){return [{id:'merge',goal:3,val:state.merges,reward:60,title:t('missionMerge')},{id:'summon',goal:5,val:state.summons,reward:45,title:t('missionSummon')},{id:'gen',goal:1,val:state.genUpgrades,reward:100,title:t('missionGen')}]}
 function missionsModal(){const defs=missionDefs();const html=defs.map(m=>{const done=m.val>=m.goal,claimed=!!state.claimed[m.id];return `<div class="mission-row"><div class="shop-art">${m.id==='merge'?'🔗':m.id==='summon'?'🌱':'🌳'}</div><div class="shop-info"><div class="shop-title">${m.title}</div><div class="shop-desc">${t('progress')}: ${Math.min(m.val,m.goal)} / ${m.goal}</div><div class="mission-progress"><span style="width:${Math.min(100,m.val/m.goal*100)}%"></span></div><div class="mission-reward">${t('rewards')}: 🪙 ${m.reward}</div></div><button class="buy-btn" data-claim="${m.id}" ${(!done||claimed)?'disabled':''}>${claimed?t('claimed'):t('claim')}</button></div>`}).join('');openModal(t('missionsTitle'),html+(defs.every(m=>m.val>=m.goal&&state.claimed[m.id])?`<div class="modal-note">${t('noMissions')}</div>`:''))}
