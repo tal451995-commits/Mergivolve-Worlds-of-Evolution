@@ -2,7 +2,7 @@
    "close" = same role, "category" = only a placeholder for the group; those need a dedicated icon). */
 (function(){'use strict';var UI='./assets/UI/';
  var COIN=UI+'icons/banner_milestone_coin.png',GEM=UI+'icons/banner_milestone_gem.png',BOLT=UI+'icons/banner_milestone_bolt.png',BOARD=UI+'items/game_board_empty__C.png';
- var D=UI+'items/derived/',I=UI+'items/';
+ var D=UI+'Items/',I=UI+'Items/';
  var SHOP={'boost-energy':[I+'energy_potion_green__A.png','exact'],'boost-lucky':[I+'vitality_brew_pink__B.png','close'],'boost-coins':[I+'coin_stack__C.png','exact'],'boost-magnet':[I+'mana_elixir_purple__B.png','needs-icon'],'boost-seed':[UI+'icons/pack/icon_egg_moss.png','close'],'boost-hammer':[UI+'buttons/btn_bar_tool.png','needs-icon'],'boost-maker':[I+'egg_forest__B.png','close'],
   'board-moon':[D+'board_moon.png','exact'],'board-ocean':[D+'board_ocean.png','exact'],'board-sunset':[D+'board_sunset.png','exact'],'board-cosmic':[D+'board_cosmic.png','exact'],
   'look-gold':[D+'maker_gold.png','exact'],'look-moon':[D+'maker_moon.png','exact'],'look-rainbow':[D+'maker_rainbow.png','exact'],
