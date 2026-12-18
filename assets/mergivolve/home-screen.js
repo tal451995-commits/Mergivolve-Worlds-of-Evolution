@@ -19,6 +19,8 @@
  var pg=pill('hs-gems','panels/pill_gems_blank.png','Gems — open shop'),gn=el('div','hs-num'),gv=$('#gemsVal');if(gv)gn.appendChild(gv);pg.appendChild(gn);
  /* cards */
  var ev=btn('hs-event','panels/card_event_dragons_lair_blank.png',"Dragon's Lair — enter the Digital World",null);ev.onclick=function(){var r=ev.getBoundingClientRect();if(window.MergivolveWorld)window.MergivolveWorld.open({x:r.left+r.width/2,y:r.top+r.height/2});else fire('#world3dBtn')};var qb=btn('hs-quests','panels/card_daily_quests_blank.png','Daily Quests','#missionsBtn');qb.insertAdjacentHTML('beforeend','<span class="hs-qt" id="hsQT"></span><span class="hs-qr hs-qr1" id="hsQ1"></span><span class="hs-qr hs-qr2" id="hsQ2"></span><span class="hs-qc" id="hsQC"></span>');ev.insertAdjacentHTML('beforeend','<span class="hs-et" id="hsET"></span>');
+    ev.insertAdjacentHTML('beforeend','<img class="hs-event-art" src="'+U+'Buttons/icon_dragon_event.png_1024_1024.png" alt="">');
+  qb.insertAdjacentHTML('beforeend','<img class="hs-quest-art" src="'+U+'Buttons/icon_quest_keeper.png_1024_1024.png" alt="">');          
  /* goal banner: plate + live progress fill + merge count + real i / X buttons */
  var bn=el('div','hs-banner',img('banners/banner_goal_progress_blank.png'));st.appendChild(bn);
  var gt=el('div','hs-gtrack'),wp=$('#worldProgress');if(wp)gt.appendChild(wp);st.appendChild(gt);
