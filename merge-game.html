@@ -323,6 +323,14 @@ const SHOP_ITEMS = [
  {id:'charm-flower',category:'companion',kind:'cosmetic',slot:'companionCharm',value:'🌼',price:290,currency:'coins',icon:'🌼',name:{he:'פרח קסום',en:'Magic Flower'},desc:{he:'פרח קטן שמקשט את דיוקן המלווה.',en:'A little flower charm for the companion portrait.'}},
  {id:'charm-halo',category:'companion',kind:'cosmetic',slot:'companionCharm',value:'💠',price:7,currency:'gems',icon:'💠',name:{he:'סמל גביש',en:'Crystal Emblem'},desc:{he:'סמל גבישי נדיר ליד המלווה.',en:'A rare crystal emblem beside your companion.'}}
 ];
+const DEMO_GEM_PACKS = Object.freeze({
+  starter:{gems:80,price:'₪4.90',name:{he:'קומץ קסם',en:'Pocket of Magic'}},
+  value:{gems:300,price:'₪14.90',name:{he:'שק יהלומים',en:'Diamond Pouch'}},
+  large:{gems:700,price:'₪29.90',name:{he:'תיבת אוצר',en:'Treasure Chest'}},
+  mega:{gems:1600,price:'₪59.90',name:{he:'אוצר אגדי',en:'Legendary Treasure'}}
+});
+
+let pendingDemoGemPack = null; 
 let activeShopTab = 'all';
 
 const TEXT={
