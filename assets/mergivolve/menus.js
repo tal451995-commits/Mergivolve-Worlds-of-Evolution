@@ -1,6 +1,6 @@
 /* Menu art: swaps the emoji used by the game's menus for real artwork. ICON_MAP lists each mapping and how sure it is ("exact" = same thing,
    "close" = same role, "category" = only a placeholder for the group; those need a dedicated icon). */
-(function(){'use strict';var UI='./assets/ui/';
+(function(){'use strict';var UI='./assets/UI/';
  var COIN=UI+'icons/banner_milestone_coin.png',GEM=UI+'icons/banner_milestone_gem.png',BOLT=UI+'icons/banner_milestone_bolt.png',BOARD=UI+'items/game_board_empty__C.png';
  var D=UI+'items/derived/',I=UI+'items/';
  var SHOP={'boost-energy':[I+'energy_potion_green__A.png','exact'],'boost-lucky':[I+'vitality_brew_pink__B.png','close'],'boost-coins':[I+'coin_stack__C.png','exact'],'boost-magnet':[I+'mana_elixir_purple__B.png','needs-icon'],'boost-seed':[UI+'icons/pack/icon_egg_moss.png','close'],'boost-hammer':[UI+'buttons/btn_bar_tool.png','needs-icon'],'boost-maker':[I+'egg_forest__B.png','close'],
